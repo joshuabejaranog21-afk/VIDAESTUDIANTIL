@@ -1,0 +1,20 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /vida-estudiantil/
+
+# Login
+RewriteRule ^login/?$ login.php [L]
+
+# Pagina publica de inicio
+RewriteRule ^inicio/?$ public/index.php [L]
+
+# Configuración
+RewriteRule ^configuracion/usuarios/(.*)$ pages/configuracion/usuarios/$1 [L]
+RewriteRule ^configuracion/password/?$ pages/configuracion/password/ [L]
+
+# Biblioteca
+RewriteRule ^biblioteca/(.*)$ pages/biblioteca/$1 [L]
+
+# Ejemplo
+RewriteRule ^example/(.*)$ pages/example/$1 [L]
+</IfModule>

@@ -1,0 +1,50 @@
+/* Smooth scroll offset for navbar */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+header[id] {
+  scroll-margin-top: 0;
+}
+
+/* Gallery items */
+.gallery-item {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  min-height: 200px;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+}
+
+/* Navbar scroll behavior */
+.navbar-transparent.scrolled {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(10px);
+}
+
+.navbar-transparent.scrolled .nav-link,
+.navbar-transparent.scrolled .navbar-brand {
+  color: #344767 !important;
+}
+
+.navbar-transparent.scrolled .btn.bg-white {
+  background: #cb0c9f !important;
+  color: #fff !important;
+}
+
+/* Info cards hover */
+.info {
+  transition: transform 0.3s ease;
+}
+
+.info:hover {
+  transform: translateY(-5px);
+}
+
+/* Stats numbers */
+.col-xl-2 h3.text-white {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
